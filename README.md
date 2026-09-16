@@ -12,6 +12,17 @@
   <em>La crevette des cavernes : aveugle, discrète, indestructible.</em>
 </p>
 
+![Niphargus — first assembled units, top view](images/keyboard_top.jpg)
+
+![Niphargus — bottom view, PCB through the polycarbonate plate](images/keyboard_bottom.jpg)
+
+<p align="center">
+  <em>First assembled units, September 2026. Working on battery and USB, with a few hand-fixes on the
+  mechanics — see <a href="docs/2026-09-05-banc-cartes-v1.md">the bench notes</a>.</em><br>
+  <em>Premiers exemplaires montés, septembre 2026. Fonctionnels sur batterie et USB, avec quelques
+  rattrapages mécaniques à la main — voir <a href="docs/2026-09-05-banc-cartes-v1.md">les notes de banc</a>.</em>
+</p>
+
 ![Niphargus PCB v2](images/nipharPCB.png)
 
 ---
